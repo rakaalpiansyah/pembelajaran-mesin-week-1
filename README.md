@@ -18,6 +18,7 @@ Warna [ 55  35  27] :  34,410 pixels
 Warna [185 183 183] :  34,858 pixels
 Warna [227 229 233] : 132,998 pixels
 Warna [100  83  78] :  19,434 pixels
+```
 
 --- 3.a. Palet Warna Dominan Kucing (Tutup jendela grafik untuk lanjut) ---
 <img width="2139" height="1216" alt="Screenshot 2026-03-07 133518" src="https://github.com/user-attachments/assets/f9d9ff38-9262-4ce8-ac7b-4b80b501c10c" />
