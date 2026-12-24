@@ -1,4 +1,4 @@
-import gdown
+from pathlib import Path
 import numpy as np
 from PIL import Image
 import matplotlib.pyplot as plt
@@ -6,12 +6,14 @@ from collections import Counter
 from rembg import remove
 from sklearn.cluster import KMeans
 
-# --- 1. Download dan Muat Gambar ---
-file_id = '1hxCYKcD8MP60rb_jwtCgA7X0-ZCHbamA'
-output_file = '1237050112.png'
+output_file = Path(__file__).with_name("1237050112.png")
+if not output_file.is_file():
+    import gdown
 
-print("Sedang mengunduh gambar...")
-gdown.download(f'https://drive.google.com/uc?id={file_id}', output_file, quiet=True)
+    print("Sedang mengunduh gambar...")
+    url = "https://drive.google.com/uc?id=1hxCYKcD8MP60rb_jwtCgA7X0-ZCHbamA"
+    if not gdown.download(url, str(output_file), quiet=True):
+        raise RuntimeError("Gambar gagal diunduh. Letakkan 1237050112.png di samping tugas1.py.")
 
 print("Memproses penghapusan background...")
 img_asli = Image.open(output_file)
